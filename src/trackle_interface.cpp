@@ -181,6 +181,11 @@ void trackleSetOtaUpdateDone(Trackle *v, int error_code)
     v->setOtaUpdateDone(error_code);
 }
 
+void trackleSetOtaUpdateProgress(Trackle *v, int percentage)
+{
+    v->setOtaUpdateProgress(percentage);
+}
+
 void trackleSetPincodeCallback(Trackle *v, pincodeCallback *pincode)
 {
     IF_NOT_INITIALIZED_WARNING();
@@ -333,6 +338,16 @@ int trackleVerifyOtaSignature(Trackle *v, const uint8_t *firmware_hash, size_t l
 bool trackleSetOtaVerificationKey(Trackle *v, const uint8_t *firmware_key, size_t length)
 {
     return v->setOtaVerificationKey(firmware_key, length);
+}
+
+bool trackleHasOtaVerificationKey(Trackle *v)
+{
+    return v->hasOtaVerificationKey();
+}
+
+bool trackleSetOtaSignature(Trackle *v, const char *signature)
+{
+    return v->setOtaSignature(signature);
 }
 
 void trackleSetDeviceClaimedCallback(Trackle *v, deviceClaimedCallback *claimedCb)

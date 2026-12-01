@@ -101,6 +101,7 @@ extern system_tick_t health_check_interval;
 // OTA / describe
 extern const char *OTA_EVENT_NAME;
 extern struct _ota_data ota_data;
+bool parse_ota_signature(const char *signature);
 extern Ota_Method otaMethod;
 extern bool updates_pending;
 extern bool updates_enabled;
