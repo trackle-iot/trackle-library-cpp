@@ -1,0 +1,12 @@
+name: tinydtls
+version: "0.8.6"
+description: DTLS 1.2 library for constrained devices, vendored from Eclipse tinydtls and modified by IOTREADY
+supplier: 'Organization: IOTREADY S.r.l.'
+originator: 'Organization: Eclipse Foundation'
+copyright: "Copyright (c) 2011, 2012, 2013, 2014, 2015 Olaf Bergmann (TZI) and others."
+url: https://github.com/eclipse-tinydtls/tinydtls
+repository: https://github.com/eclipse-tinydtls/tinydtls.git
+license: EPL-1.0 OR BSD-3-Clause
+cpe: cpe:2.3:a:eclipse:tinydtls:{}:*:*:*:*:*:*:*
+purl: pkg:github/eclipse-tinydtls/tinydtls@{}
+hash: 6d16e3af43b3f0675d3da6b765d893a0ec746e36

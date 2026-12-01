@@ -1,0 +1,19 @@
+name: trackle-library
+version: "4.5.2"
+description: Trackle IoT client library
+url: https://github.com/trackle-iot/trackle-library-cpp/releases/download/v4.5.2/trackle-library-cpp-v4.5.2.tar.gz
+repository: https://github.com/trackle-iot/trackle-library-cpp.git
+supplier: 'Organization: IOTREADY S.r.l.'
+copyright: "Copyright (c) 2022 IOTREADY S.r.l."
+license: LicenseRef-Trackle-Source-Available-1.0
+purl: pkg:github/trackle-iot/trackle-library-cpp@v{}
+custom-licenses:
+  - id: LicenseRef-Trackle-Source-Available-1.0
+    name: Trackle Source-Available License Agreement 1.0
+    file: LICENSE
+    url: https://github.com/trackle-iot/trackle-library-cpp/blob/v4.5.2/LICENSE
+manifests:
+  - path: sbom_tinydtls.yml
+    dest: lib/tinydtls
+  - path: sbom_micro-ecc.yml
+    dest: lib/micro-ecc
