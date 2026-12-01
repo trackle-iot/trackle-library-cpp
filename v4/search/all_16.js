@@ -11,6 +11,6 @@ var searchData=
   ['updatestatecb_8',['updateStateCb',['../trackle_8cpp.html#a83f74692a7718274232e9f5e73e0204a',1,'trackle.cpp']]],
   ['upload_9',['2. Optional periodic upload',['../md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md6',1,'']]],
   ['usage_20and_20api_10',['Usage and API',['../md__r_e_a_d_m_e.html#autotoc_md24',1,'']]],
-  ['use_11',['Licensing &amp; Commercial Use',['../md__r_e_a_d_m_e.html#autotoc_md31',1,'']]],
+  ['use_11',['Licensing &amp;amp; Commercial Use',['../md__r_e_a_d_m_e.html#autotoc_md31',1,'']]],
   ['use_20it_12',['How to use it',['../md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md4',1,'']]]
 ];

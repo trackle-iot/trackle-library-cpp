@@ -30,13 +30,13 @@ var NAVTREE =
       [ "How to use it", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md4", [
         [ "1. Keep values up to date", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md5", null ],
         [ "2. Optional periodic upload", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md6", null ],
-        [ "3. Call <tt>loop()</tt> regularly", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md7", null ],
+        [ "3. Call <span class=\"tt\">loop()</span> regularly", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md7", null ],
         [ "4. Force a publish when needed", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md8", null ]
       ] ],
       [ "Available keys", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md10", [
-        [ "System (<tt>diagnosticSystem</tt>)", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md11", null ],
-        [ "Network (<tt>diagnosticNetwork</tt>)", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md12", null ],
-        [ "Cloud (<tt>diagnosticCloud</tt>) — mostly filled by the library", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md13", null ],
+        [ "System (<span class=\"tt\">diagnosticSystem</span>)", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md11", null ],
+        [ "Network (<span class=\"tt\">diagnosticNetwork</span>)", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md12", null ],
+        [ "Cloud (<span class=\"tt\">diagnosticCloud</span>) — mostly filled by the library", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md13", null ],
         [ "Value semantics worth knowing", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md14", null ],
         [ "Cloud disconnect reasons", "md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md15", null ]
       ] ],
@@ -56,9 +56,9 @@ var NAVTREE =
           [ "Generating Public/Private Key Pair for OTA Verification", "md__r_e_a_d_m_e.html#autotoc_md29", null ]
         ] ]
       ] ],
-      [ "Licensing & Commercial Use", "md__r_e_a_d_m_e.html#autotoc_md31", [
+      [ "Licensing &amp; Commercial Use", "md__r_e_a_d_m_e.html#autotoc_md31", [
         [ "Key Terms", "md__r_e_a_d_m_e.html#autotoc_md32", null ],
-        [ "Commercial Licensing & Inquiries", "md__r_e_a_d_m_e.html#autotoc_md33", null ]
+        [ "Commercial Licensing &amp; Inquiries", "md__r_e_a_d_m_e.html#autotoc_md33", null ]
       ] ]
     ] ],
     [ "Deprecated List", "deprecated.html", null ],
@@ -93,8 +93,9 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"trackle__interface_8cpp.html#a17091da7833c1abc38e7c9a6dd70be2a"
+"trackle__interface_8cpp.html#a0ee059721d5f1f19473a922e5de0a14c"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

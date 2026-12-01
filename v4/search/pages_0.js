@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['deprecated_20list_0',['Deprecated List',['../deprecated.html',1,'']]],
-  ['diagnostics_1',['Trackle Library Diagnostics',['../md__d_i_a_g_n_o_s_t_i_c.html',1,'']]]
+  ['1_20keep_20values_20up_20to_20date_0',['1. Keep values up to date',['../md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md5',1,'']]]
 ];

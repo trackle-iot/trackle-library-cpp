@@ -8,7 +8,7 @@ var searchData=
   ['default_5fsave_5fsession_5',['default_save_session',['../trackle_8cpp.html#a35dd071bdc860887e1de89962b26198b',1,'trackle.cpp']]],
   ['default_5fsignal_5fcb_6',['default_signal_cb',['../trackle_8cpp.html#a61f423a4b7c6d45c6e31430ce7a148d6',1,'trackle.cpp']]],
   ['default_5fsystem_5fset_5ftime_5fcb_7',['default_system_set_time_cb',['../trackle_8cpp.html#a984bd085c52a588621f0c9753b3f67b4',1,'trackle.cpp']]],
-  ['deletetrackle_8',['deletetrackle',['../trackle__interface_8h.html#a1d6ad19d14b63860af91016377eef2f0',1,'deleteTrackle(Trackle *v) DYNLIB:&#160;trackle_interface.cpp'],['../trackle__interface_8cpp.html#a0cc175482389c8cec36ff1989736b013',1,'deleteTrackle(Trackle *v):&#160;trackle_interface.cpp']]],
+  ['deletetrackle_8',['deleteTrackle',['../trackle__interface_8h.html#a1d6ad19d14b63860af91016377eef2f0',1,'deleteTrackle(Trackle *v) DYNLIB:&#160;trackle_interface.cpp'],['../trackle__interface_8cpp.html#a0cc175482389c8cec36ff1989736b013',1,'deleteTrackle(Trackle *v):&#160;trackle_interface.cpp']]],
   ['diagnosticcloud_9',['diagnosticCloud',['../class_trackle.html#a80b204c04df108d67d4d089c4fdfefdb',1,'Trackle']]],
   ['diagnosticnetwork_10',['diagnosticNetwork',['../class_trackle.html#ae1d84844979503be977fb5a05bd6616b',1,'Trackle']]],
   ['diagnosticsystem_11',['diagnosticSystem',['../class_trackle.html#a6c604a8f53a1edda53f94dc150d78e26',1,'Trackle']]],

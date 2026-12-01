@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['trackle_20library_0',['Trackle library',['../md__r_e_a_d_m_e.html',1,'']]],
-  ['trackle_20library_20diagnostics_1',['Trackle Library Diagnostics',['../md__d_i_a_g_n_o_s_t_i_c.html',1,'']]]
+  ['3_20call_20loop_20regularly_0',['3. Call &lt;span class=&quot;tt&quot;&gt;loop()&lt;/span&gt; regularly',['../md__d_i_a_g_n_o_s_t_i_c.html#autotoc_md7',1,'']]]
 ];
