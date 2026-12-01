@@ -1,0 +1,11 @@
+name: micro-ecc
+version: "1.1"
+description: A small and fast ECDH and ECDSA implementation for 8-bit, 32-bit, and 64-bit processors
+supplier: 'Person: Kenneth MacKay'
+copyright: "Copyright (c) 2014, Kenneth MacKay"
+url: https://github.com/kmackay/micro-ecc
+repository: https://github.com/kmackay/micro-ecc.git
+license: BSD-2-Clause
+cpe: cpe:2.3:a:micro-ecc_project:micro-ecc:{}:*:*:*:*:*:*:*
+purl: pkg:github/kmackay/micro-ecc@v{}
+hash: e97209d51de4d95ff940ed43810ba535989f74ca

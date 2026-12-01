@@ -221,6 +221,13 @@ extern "C"
     void trackleSetOtaUpdateDone(Trackle *v, int error_code) DYNLIB;
 
     /*!
+     * @copybrief Trackle::setOtaUpdateProgress()
+     * @trackle
+     * @copydetails Trackle::setOtaUpdateProgress()
+     */
+    void trackleSetOtaUpdateProgress(Trackle *v, int percentage) DYNLIB;
+
+    /*!
      * @copybrief Trackle::setPincodeCallback()
      * @trackle
      * @copydetails Trackle::setPincodeCallback()
@@ -408,6 +415,20 @@ extern "C"
      * @copydetails Trackle::setOtaVerificationKey()
      */
     bool trackleSetOtaVerificationKey(Trackle *v, const uint8_t *firmware_key, size_t length);
+
+    /*!
+     * @copybrief Trackle::hasOtaVerificationKey()
+     * @trackle
+     * @copydetails Trackle::hasOtaVerificationKey()
+     */
+    bool trackleHasOtaVerificationKey(Trackle *v);
+
+    /*!
+     * @copybrief Trackle::setOtaSignature()
+     * @trackle
+     * @copydetails Trackle::setOtaSignature()
+     */
+    bool trackleSetOtaSignature(Trackle *v, const char *signature);
 
     /*!
      * @copybrief Trackle::setDeviceClaimedCallback()

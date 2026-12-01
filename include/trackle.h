@@ -462,6 +462,13 @@ public:
         void setOtaUpdateDone(int error_code);
 
         /**
+         * @brief Publish OTA download progress.
+         *
+         * @param percentage Download progress, 0–100.
+         */
+        void setOtaUpdateProgress(int percentage);
+
+        /**
          * @brief It sets the pincode callback function.
          *
          * @param pincode The pincode of the Trackle device.
@@ -655,6 +662,21 @@ public:
          * @return true if the operation is successful, false otherwise.
          */
         bool setOtaVerificationKey(const uint8_t *firmware_key, size_t length);
+
+        /**
+         * @brief This function returns true if an OTA verification key has been set.
+         *
+         * @return true if a key is available, false otherwise.
+         */
+        bool hasOtaVerificationKey();
+
+        /**
+         * @brief This function sets the signature of the next firmware OTA, for updates not received from the cloud (ex. via Bluetooth).
+         *
+         * @param signature DER encoded ECDSA signature as hex string, same format sent by the cloud.
+         * @return true if the signature is valid and has been stored, false otherwise.
+         */
+        bool setOtaSignature(const char *signature);
 
         /**
          * @brief Sets the callback function for device claimed status.

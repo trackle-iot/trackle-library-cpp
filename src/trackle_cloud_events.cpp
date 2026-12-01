@@ -99,7 +99,7 @@ static void handle_pin_code(const char *data)
     }
 }
 
-static void parse_ota_signature(const char *signature)
+bool parse_ota_signature(const char *signature)
 {
     ota_data.has_signature = true;
 
@@ -107,7 +107,7 @@ static void parse_ota_signature(const char *signature)
     {
         LOG(WARN, "No firmware signature");
         ota_data.has_signature = false;
-        return;
+        return false;
     }
 
     uint8_t raw_signature[80]; // Fixed buffer, theoretical max is 72 bytes
@@ -119,7 +119,7 @@ static void parse_ota_signature(const char *signature)
     {
         LOG(ERROR, "Signature too long: %zu bytes", sig_len);
         ota_data.has_signature = false;
-        return;
+        return false;
     }
 
     for (size_t i = 0; i < sig_len; i++)
@@ -136,7 +136,7 @@ static void parse_ota_signature(const char *signature)
     {
         LOG(ERROR, "Failed to parse r from signature");
         ota_data.has_signature = false;
-        return;
+        return false;
     }
 
     sig_data += r_consumed;
@@ -146,7 +146,7 @@ static void parse_ota_signature(const char *signature)
     {
         LOG(ERROR, "Failed to parse s from signature");
         ota_data.has_signature = false;
-        return;
+        return false;
     }
 
     memcpy(ota_data.firmware_signature, result_r, DTLS_EC_KEY_SIZE);
@@ -159,6 +159,7 @@ static void parse_ota_signature(const char *signature)
         sprintf(signature_hex + 2 * i, "%02x", ota_data.firmware_signature[i]);
     }
     LOG(INFO, "Firmware signature in hex: %s", signature_hex);
+    return true;
 }
 
 static void start_ota_update(Trackle *trackle, const char *url, uint32_t crc)

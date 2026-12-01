@@ -447,6 +447,21 @@ void Trackle::setOtaUpdateDone(int error_code)
     ota_data.running = false;
 }
 
+void Trackle::setOtaUpdateProgress(int percentage)
+{
+    char ota_cloud_message[256];
+
+    if (ota_data.running)
+    {
+        sprintf(ota_cloud_message, "progress,%s,%d", ota_data.ota_job_id, percentage);
+        publish(OTA_EVENT_NAME, ota_cloud_message, PRIVATE);
+    }
+    else
+    {
+        LOG(ERROR, "Ota not running!");
+    }
+}
+
 void Trackle::setPincodeCallback(pincodeCallback *pincode)
 {
     pincodeCb = pincode;
@@ -678,6 +693,16 @@ bool Trackle::setOtaVerificationKey(const uint8_t *firmware_key, size_t length)
     memcpy(ota_data.firmware_signature_key, &firmware_key[PUB_KEY_OFFSET + 1], PUB_KEY_XY_SIZE);
     ota_data.has_firmware_key = true;
     return true;
+}
+
+bool Trackle::hasOtaVerificationKey()
+{
+    return ota_data.has_firmware_key;
+}
+
+bool Trackle::setOtaSignature(const char *signature)
+{
+    return parse_ota_signature(signature);
 }
 
 int Trackle::verifyOtaSignature(const uint8_t *firmware_hash, size_t length)

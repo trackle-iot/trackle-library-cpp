@@ -1,0 +1,75 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3f6c1a90-7b24-4e1d-9a55-0c8e2d4b6f17",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-04T12:19:00Z",
+    "authors": [{ "name": "Ferrandi Flavio" }],
+    "component": {
+      "type": "library",
+      "bom-ref": "trackle-library@4.5.2",
+      "name": "trackle-library",
+      "version": "4.5.2",
+      "supplier": { "name": "IOTREADY S.r.l." },
+      "licenses": [
+        {
+          "license": {
+            "name": "Trackle Source-Available License Agreement 1.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/trackle-iot/trackle-library-cpp@v4.5.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/trackle-iot/trackle-library-cpp"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/trackle-iot/trackle-library-cpp/releases/download/v4.5.2/trackle-library-cpp-v4.5.2.tar.gz"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "tinydtls@0.8.6",
+      "name": "tinydtls",
+      "version": "0.8.6",
+      "supplier": { "name": "Eclipse Foundation" },
+      "author": "Olaf Bergmann",
+      "licenses": [{ "expression": "EPL-1.0 AND BSD-3-Clause" }],
+      "purl": "pkg:github/eclipse/tinydtls@0.8.6",
+      "cpe": "cpe:2.3:a:eclipse:tinydtls:0.8.6:*:*:*:*:*:*:*",
+      "pedigree": {
+        "ancestors": [
+          {
+            "type": "library",
+            "name": "tinydtls",
+            "version": "0.8.6",
+            "purl": "pkg:github/eclipse/tinydtls@0.8.6"
+          }
+        ],
+        "notes": "Vendored copy in lib/tinydtls, modified by IOTREADY from tinydtls 0.8.6: upstream sync with Connection ID and session tickets, dtls_prng signature, handshake key validation, and OTA signature."
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "micro-ecc@1.0.0",
+      "name": "micro-ecc",
+      "version": "1.0.0",
+      "supplier": { "name": "Kenneth MacKay" },
+      "licenses": [{ "license": { "id": "BSD-2-Clause" } }],
+      "purl": "pkg:github/kmackay/micro-ecc@1.0.0",
+      "description": "Vendored copy in lib/micro-ecc, unmodified since it was vendored on 2023-06-22."
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "trackle-library@4.5.2",
+      "dependsOn": ["tinydtls@0.8.6", "micro-ecc@1.0.0"]
+    }
+  ]
+}
